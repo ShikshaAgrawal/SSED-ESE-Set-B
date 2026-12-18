@@ -6,7 +6,7 @@
 |---|---|
 | **Name** | Shiksha Agarwal |
 | **Registration / University Roll Number** | `202401100400175` |
-| **Class and Section** | CSE AIML-B |
+| **Class and Section** | CSE AIML-C |
 | **Subject** | SSED (`AI316B`) |
 | **Examination** | ESE |
 | **Question Paper** | Set B |
